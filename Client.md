@@ -1,0 +1,1 @@
+Le client est basé sur [Electron](https://electronjs.org/) qui est un framework permettant de développer des applications de bureau avec des technologies web
