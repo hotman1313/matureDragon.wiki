@@ -4,4 +4,4 @@ MatureDragon est un jeu éducatif permettant de résoudre des équations avec de
 
 Il s'agit d'une légère  amélioration de [LatexDragon](https://github.com/huacayacauh/LatexDragon). 
 
-L'application est composée d'un client et d'un serveur.
+L'application est composée d'un [client](https://github.com/hotman1313/matureDragon/wiki/Client) et d'un [servuer](https://github.com/hotman1313/matureDragon/wiki/Serveur).
