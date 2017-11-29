@@ -18,6 +18,7 @@ Lancer : `electron .`
 Télécharger le serveur : `git clone https://github.com/hotman1313/matureDragon -b server`
 
 Se placer à la racine du dossier serveur.
+
 Lancer d'abord : `gradle build`
 
 Puis : `gradle tomcatRunWar`
