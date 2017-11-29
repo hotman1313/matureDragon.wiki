@@ -1,0 +1,2 @@
+Le serveur contient le [moteur de gestion des expressions](https://github.com/pja35/Kraken-Free-Dragon) qui l'essence même du projet. De plus, il est basé sur l'API REST qui permet d'interagir avec le client au moyens de simples requêtes http.
+Tous les détails concernant le serveur sont disponibles [ici](https://github.com/huacayacauh/LatexDragon/wiki/Architecture-du-serveur).
